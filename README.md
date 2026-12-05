@@ -25,7 +25,7 @@ By expressing the initial value with the 2-adic parameter $k = 11$ as $x_0 = m \
 
 - **Termination Term:** $x_{10} = 6,239,401,475,993,531 = 23 \times 163 \times 347 \times 4,796,208,077$
 
-The divisibility of the 11th term $x_{10}$ by $23$ is consistent with the periodic structure governed by the multiplicative order $\mathrm{ord}_{23}(3/2) = 11$ modulo $23$.
+The divisibility of the 11th term $x_{10}$ by $23$ is consistent with the periodic structure governed by the multiplicative order $\mathrm{ord}_{23}(3/2) = 11$ modulo $23$.　
 
 ---
 
